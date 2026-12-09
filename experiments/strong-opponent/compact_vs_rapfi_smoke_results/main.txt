@@ -1,0 +1,8 @@
+===== main =====
+5 games, challenger = strong-opponent
+strong-opponent (B) vs strong-opponent (W) -> white [five_in_a_row] 14 stones, 3591 ms, opening 7,7 8,8 6,6 8,6
+strong-opponent (B) vs strong-opponent (W) -> black [five_in_a_row] 19 stones, 7540 ms, opening 7,7 8,8 6,6 8,6
+strong-opponent (B) vs strong-opponent (W) -> white [five_in_a_row] 12 stones, 14978 ms, opening 7,7 8,7
+strong-opponent (B) vs strong-opponent (W) -> black [five_in_a_row] 13 stones, 5649 ms, opening 7,7 8,7
+strong-opponent (B) vs strong-opponent (W) -> white [five_in_a_row] 14 stones, 9780 ms, opening 7,7 7,8 8,8 8,7
+score 0.0/5 (W 0 / D 0 / L 5)

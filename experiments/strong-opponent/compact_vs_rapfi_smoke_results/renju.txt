@@ -1,0 +1,8 @@
+===== renju =====
+5 games, challenger = strong-opponent
+strong-opponent (B) vs strong-opponent (W) -> white [five_in_a_row] 14 stones, 1619 ms, opening 7,7 8,8 6,6 8,6
+strong-opponent (B) vs strong-opponent (W) -> black [five_in_a_row] 15 stones, 6336 ms, opening 7,7 8,8 6,6 8,6
+strong-opponent (B) vs strong-opponent (W) -> white [forbidden_double_three] 21 stones, 21685 ms, opening 7,7 8,7
+strong-opponent (B) vs strong-opponent (W) -> black [five_in_a_row] 13 stones, 9276 ms, opening 7,7 8,7
+strong-opponent (B) vs strong-opponent (W) -> white [five_in_a_row] 18 stones, 10910 ms, opening 7,7 7,8 8,8 8,7
+score 0.0/5 (W 0 / D 0 / L 5)

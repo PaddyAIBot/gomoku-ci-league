@@ -1,0 +1,53 @@
+===== big_renju =====
+50 games, challenger = strong-opponent
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 23 stones, 15475 ms, opening 9,9 11,9
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 30 stones, 116872 ms, opening 9,9 11,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 21 stones, 10223 ms, opening 9,9 9,10 10,10 10,9
+S_012 (B) vs strong-opponent (W) -> white [forbidden_double_three] 25 stones, 84241 ms, opening 9,9 9,10 10,10 10,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 23 stones, 15578 ms, opening 9,9 11,9
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 32 stones, 106564 ms, opening 9,9 11,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 25 stones, 22362 ms, opening 9,9 10,9
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 34 stones, 125701 ms, opening 9,9 10,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 25 stones, 23901 ms, opening 9,9 10,9
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 28 stones, 85575 ms, opening 9,9 10,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 21 stones, 10219 ms, opening 9,9 9,10 10,10 10,9
+S_012 (B) vs strong-opponent (W) -> white [forbidden_double_three] 25 stones, 83641 ms, opening 9,9 9,10 10,10 10,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 25 stones, 15902 ms, opening 9,9 10,10
+S_012 (B) vs strong-opponent (W) -> white [forbidden_double_three] 25 stones, 80529 ms, opening 9,9 10,10
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 25 stones, 23864 ms, opening 9,9 10,9
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 34 stones, 114600 ms, opening 9,9 10,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 23 stones, 15511 ms, opening 9,9 11,9
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 30 stones, 107963 ms, opening 9,9 11,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 21 stones, 10389 ms, opening 9,9 9,10 10,10 10,9
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 32 stones, 102640 ms, opening 9,9 9,10 10,10 10,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 23 stones, 14171 ms, opening 9,9 10,10
+S_012 (B) vs strong-opponent (W) -> white [forbidden_double_three] 25 stones, 80509 ms, opening 9,9 10,10
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 23 stones, 15543 ms, opening 9,9 11,9
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 30 stones, 106642 ms, opening 9,9 11,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 21 stones, 9626 ms, opening 9,9 10,10 8,8 10,8
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 30 stones, 105771 ms, opening 9,9 10,10 8,8 10,8
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 21 stones, 9653 ms, opening 9,9 10,10 8,8 10,8
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 30 stones, 104699 ms, opening 9,9 10,10 8,8 10,8
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 21 stones, 9131 ms, opening 9,9 9,10 10,10 10,9
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 32 stones, 101786 ms, opening 9,9 9,10 10,10 10,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 21 stones, 10207 ms, opening 9,9 9,10 10,10 10,9
+S_012 (B) vs strong-opponent (W) -> white [forbidden_double_three] 25 stones, 83155 ms, opening 9,9 9,10 10,10 10,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 27 stones, 24009 ms, opening 9,9 10,9
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 34 stones, 120577 ms, opening 9,9 10,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 21 stones, 10185 ms, opening 9,9 9,10 10,10 10,9
+S_012 (B) vs strong-opponent (W) -> white [forbidden_double_three] 25 stones, 83154 ms, opening 9,9 9,10 10,10 10,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 23 stones, 15524 ms, opening 9,9 11,9
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 30 stones, 106664 ms, opening 9,9 11,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 27 stones, 13545 ms, opening 9,9 11,10
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 38 stones, 127673 ms, opening 9,9 11,10
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 27 stones, 15429 ms, opening 9,9 10,10
+S_012 (B) vs strong-opponent (W) -> white [forbidden_double_three] 25 stones, 80649 ms, opening 9,9 10,10
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 25 stones, 12175 ms, opening 9,9 11,10
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 42 stones, 133437 ms, opening 9,9 11,10
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 25 stones, 23973 ms, opening 9,9 10,9
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 30 stones, 78628 ms, opening 9,9 10,9
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 23 stones, 13381 ms, opening 9,9 11,10
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 38 stones, 125333 ms, opening 9,9 11,10
+strong-opponent (B) vs S_012 (W) -> black [five_in_a_row] 21 stones, 10267 ms, opening 9,9 9,10 10,10 10,9
+S_012 (B) vs strong-opponent (W) -> white [five_in_a_row] 32 stones, 103358 ms, opening 9,9 9,10 10,10 10,9
+score 50.0/50 (W 50 / D 0 / L 0)

@@ -1,0 +1,53 @@
+===== big_renju =====
+50 games, challenger = PaddyAIBot
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 38 stones, 39321 ms, opening 9,9 11,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 23 stones, 11736 ms, opening 9,9 11,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [forbidden_double_three] 19 stones, 16703 ms, opening 9,9 10,10
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 23 stones, 11893 ms, opening 9,9 10,10
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 24 stones, 15521 ms, opening 9,9 10,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 25 stones, 19534 ms, opening 9,9 10,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [forbidden_double_three] 19 stones, 16608 ms, opening 9,9 10,10
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 23 stones, 11064 ms, opening 9,9 10,10
+PaddyAIBot (B) vs strong-opponent (W) -> white [forbidden_double_three] 27 stones, 22830 ms, opening 9,9 9,10 10,10 10,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 23 stones, 6117 ms, opening 9,9 9,10 10,10 10,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [forbidden_double_three] 25 stones, 20088 ms, opening 9,9 11,10
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 21 stones, 8471 ms, opening 9,9 11,10
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 34 stones, 32306 ms, opening 9,9 10,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 25 stones, 18926 ms, opening 9,9 10,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 30 stones, 29952 ms, opening 9,9 10,10 8,8 10,8
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 21 stones, 6431 ms, opening 9,9 10,10 8,8 10,8
+PaddyAIBot (B) vs strong-opponent (W) -> white [forbidden_double_three] 19 stones, 16703 ms, opening 9,9 10,10
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 27 stones, 11439 ms, opening 9,9 10,10
+PaddyAIBot (B) vs strong-opponent (W) -> white [forbidden_double_three] 27 stones, 24406 ms, opening 9,9 9,10 10,10 10,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 23 stones, 6130 ms, opening 9,9 9,10 10,10 10,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 38 stones, 39333 ms, opening 9,9 11,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 23 stones, 11923 ms, opening 9,9 11,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 22 stones, 15082 ms, opening 9,9 11,10
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 21 stones, 9876 ms, opening 9,9 11,10
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 28 stones, 24875 ms, opening 9,9 11,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 23 stones, 11847 ms, opening 9,9 11,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 30 stones, 29354 ms, opening 9,9 10,10 8,8 10,8
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 21 stones, 6415 ms, opening 9,9 10,10 8,8 10,8
+PaddyAIBot (B) vs strong-opponent (W) -> white [forbidden_double_three] 25 stones, 19807 ms, opening 9,9 11,10
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 21 stones, 10112 ms, opening 9,9 11,10
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 28 stones, 15479 ms, opening 9,9 10,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 25 stones, 19329 ms, opening 9,9 10,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 30 stones, 29286 ms, opening 9,9 10,10 8,8 10,8
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 21 stones, 6419 ms, opening 9,9 10,10 8,8 10,8
+PaddyAIBot (B) vs strong-opponent (W) -> white [forbidden_double_three] 25 stones, 20542 ms, opening 9,9 11,10
+strong-opponent (B) vs PaddyAIBot (W) -> white [illegal_move] 8 stones, 9596 ms, opening 9,9 11,10
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 38 stones, 39267 ms, opening 9,9 11,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 23 stones, 11713 ms, opening 9,9 11,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [forbidden_double_three] 27 stones, 23805 ms, opening 9,9 9,10 10,10 10,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 23 stones, 6131 ms, opening 9,9 9,10 10,10 10,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [forbidden_double_three] 27 stones, 23815 ms, opening 9,9 9,10 10,10 10,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 23 stones, 6123 ms, opening 9,9 9,10 10,10 10,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [forbidden_double_three] 27 stones, 24295 ms, opening 9,9 9,10 10,10 10,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 21 stones, 5822 ms, opening 9,9 9,10 10,10 10,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [forbidden_double_three] 27 stones, 24398 ms, opening 9,9 9,10 10,10 10,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 23 stones, 6117 ms, opening 9,9 9,10 10,10 10,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 30 stones, 29222 ms, opening 9,9 10,10 8,8 10,8
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 21 stones, 6559 ms, opening 9,9 10,10 8,8 10,8
+PaddyAIBot (B) vs strong-opponent (W) -> white [forbidden_double_three] 25 stones, 20462 ms, opening 9,9 11,10
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 21 stones, 10096 ms, opening 9,9 11,10
+score 1.0/50 (W 1 / D 0 / L 49)

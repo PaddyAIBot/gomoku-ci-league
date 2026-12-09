@@ -1,0 +1,8 @@
+===== big_renju =====
+5 games, challenger = strong-opponent
+strong-opponent (B) vs PaddyAIBot (W) -> white [five_in_a_row] 12 stones, 31 ms, opening 9,9 10,10 8,8 10,8
+PaddyAIBot (B) vs strong-opponent (W) -> black [five_in_a_row] 19 stones, 51 ms, opening 9,9 10,10 8,8 10,8
+strong-opponent (B) vs PaddyAIBot (W) -> white [five_in_a_row] 12 stones, 31 ms, opening 9,9 10,9
+PaddyAIBot (B) vs strong-opponent (W) -> black [five_in_a_row] 9 stones, 21 ms, opening 9,9 10,9
+strong-opponent (B) vs PaddyAIBot (W) -> white [five_in_a_row] 12 stones, 28 ms, opening 9,9 10,10 8,8 10,8
+score 0.0/5 (W 0 / D 0 / L 5)

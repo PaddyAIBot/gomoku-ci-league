@@ -1,0 +1,8 @@
+===== big =====
+5 games, challenger = PaddyAIBot
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 46 stones, 49526 ms, opening 9,9 10,9
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 25 stones, 16937 ms, opening 9,9 10,9
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 34 stones, 29368 ms, opening 9,9 10,10
+strong-opponent (B) vs PaddyAIBot (W) -> black [five_in_a_row] 25 stones, 10353 ms, opening 9,9 10,10
+PaddyAIBot (B) vs strong-opponent (W) -> white [five_in_a_row] 38 stones, 38553 ms, opening 9,9 11,9
+score 0.0/5 (W 0 / D 0 / L 5)
